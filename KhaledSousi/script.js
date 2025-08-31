@@ -21,3 +21,12 @@ function Student(name , age , grade) {
   }
 }
 
+
+const firstStudent = new Student("Khaled", "23" , "A")
+firstStudent.introduce()
+
+firstStudent.setGrade("F")
+console.log(firstStudent.getGrade()) //DONE
+
+firstStudent.setGrade("D")
+console.log(firstStudent.getGrade()) // ERROR 
