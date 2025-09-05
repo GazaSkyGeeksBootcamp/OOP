@@ -15,11 +15,11 @@ function Student(name, age, propGrade) {
     this.name = name;
     this.age = age;
     this.setGrade(propGrade);
-    this.introduce = function () {
-        console.log(`Hello, my name is ${this.name}, I am ${this.age} years old and I am in grade ${this.getGrade()}.`);
-    }
 }
 
+Student.prototype.introduce = function () {
+    console.log(`Hello, my name is ${this.name}, I am ${this.age} years old and I am in grade ${this.getGrade()}.`);
+};
 let student = new Student("Alice", 20, "A");
 student.introduce(); // that will work fine
 
